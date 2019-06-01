@@ -2,6 +2,8 @@
 
 **I may provide some sort of installer, once there is no more coding to be done.**
 
+The [original instructions](https://github.com/nklerk/neeo_driver-kodi/blob/master/README.md#getting-started) are still valid (mostly).
+
 ## Optional reading
 
 This is essentially just a Node.js module. There are loads of docs covering Node/NPM installation all over the web. You don't have to settle for this. Here is a couple of links to get you started:
