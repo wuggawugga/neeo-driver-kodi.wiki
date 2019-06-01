@@ -21,7 +21,7 @@ Your driver should now be up and running.
 
 ## Troubleshooting
 
-The only (usual) problems I have ever seen have been solved by restarting the driver and/or clearing the configuration.
+The only (usual) problems I have ever seen have been solved by restarting the driver (_Ctrl+C_, `npm start`) and/or clearing the configuration (`npm run clearConfig`).
 
 ### Restarting
 
