@@ -12,5 +12,4 @@ This implements the _content-aware commands_ from the original driver, but in a 
 
 The keymap is defined in `lib/kodiKeymap.js` and functions just like the Kodi XML one: For each Kodi window, any input action is mapped to a different output action. Window IDs are mapped in `lib/windowIDs.js`.
 
-Together with the button definitions in `lib/kodiCommands.js`, this gives you complete control.
 
