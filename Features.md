@@ -1,3 +1,10 @@
+All features from the original driver should be included in this version, but most of them are invisible to the user.
+This page describes features worth tinkering with.
+
+# Image cache
+To avoid sending large images directly to the brain (as recommended in the SDK docs), the driver includes an internal web service, which resizes and caches the images in memory on the driver host.
+The SDk docs don't say why it's not nice to have the brain resize images, but I presume it's because the brain CPU might be too slow and/or get too hot.
+However, if resizing images on the brain doesn't bother you, or the driver is running on slow hardware, this can be disabled.
 
 # Input
 Almost all of the input to the driver is done via buttons, which each execute a Kodi command. To mimic Kodi's normal behaviour, a keymap optionally translates each button press to a different command, depending on which window is active in Kodi. This could be viewed as superfluous with NEEO, since the screen can accommodate as virtual buttons as needed, thus negating the need for one button to have more than one function. On the other hand, having a remote with hundreds of buttons may not be for everyone, so both the command definitions and keymap have been designed to be easy to customize.
